@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Juego del Laberinto</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <div class="page">
+    <h1>🌀 Laberinto</h1>
+    <p>Usa las flechas o los botones para mover la casilla verde hasta la meta 🏁</p>
+
+    <div id="info">
+      <span id="moves">Movimientos: 0</span>
+      <button id="resetBtn">Reiniciar</button>
+    </div>
+
+    <div id="maze" aria-label="Laberinto">
+      <div id="player" aria-hidden="true"></div>
+      <div id="goal" aria-hidden="true">🏁</div>
+
+      <!-- Paredes (puedes modificar posiciones/ tamaños para crear otro laberinto) -->
+      <div class="wall" style="top:50px; left:0px;   width:300px; height:20px;"></div>
+      <div class="wall" style="top:50px; left:280px; width:20px;  height:200px;"></div>
+      <div class="wall" style="top:230px; left:60px; width:260px; height:20px;"></div>
+      <div class="wall" style="top:120px; left:60px; width:20px;  height:110px;"></div>
+      <div class="wall" style="top:120px; left:140px; width:160px;height:20px;"></div>
+      <div class="wall" style="top:170px; left:200px; width:20px;  height:120px;"></div>
+      <div class="wall" style="top:300px; left:0px;   width:220px; height:20px;"></div>
+    </div>
+
+    <p id="message" class="msg">¡Comienza el juego!</p>
+
+    <!-- Controles táctiles -->
+    <div id="touch-controls" class="touch-controls" aria-hidden="false">
+      <button class="tbtn" data-dir="up">⬆</button>
+      <div>
+        <button class="tbtn" data-dir="left">⬅</button>
+        <button class="tbtn" data-dir="down">⬇</button>
+        <button class="tbtn" data-dir="right">➡</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
